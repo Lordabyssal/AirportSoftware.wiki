@@ -1,9 +1,13 @@
-Welcome to the Airport Software wiki!
-
 This is a project for my Database course (COMP 230)
 
 Goals (This is just the implementation stage)
 
+Implementation and Validation
+<ul> 
+<li>You are required to create an Oracle database that will support the queries.  You should select  appropriate data types for each of the attributes in the tables.</li>
+<li>You should submit the following in the form of a simple report.  You should include a print of the Oracle spool file as an appendix.</li>
+<li>Presentation of results in suitable report format.</li>
+<br><br>
 Create and populate a database correctly<br>
 <ul>
 <li>Present a rationale for the SQL statements</li>

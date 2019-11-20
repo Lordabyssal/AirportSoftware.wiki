@@ -7,6 +7,7 @@ Implementation and Validation
 <li>You are required to create an Oracle database that will support the queries.  You should select  appropriate data types for each of the attributes in the tables.</li>
 <li>You should submit the following in the form of a simple report.  You should include a print of the Oracle spool file as an appendix.</li>
 <li>Presentation of results in suitable report format.</li>
+</ul>
 <br><br>
 Create and populate a database correctly<br>
 <ul>
